@@ -66,6 +66,7 @@ _We'll keep updating this — feel free to [contribute](https://github.com/nocod
 | Exploding Topics | Free / Paid | Identifying trending business opportunities | [Exploding Topics](https://explodingtopics.com) |
 | SurveyMonkey / Typeform | Free / Paid | Validating ideas with surveys | [SurveyMonkey](https://www.surveymonkey.com) / [Typeform](https://www.typeform.com) |
 | Google Trends | Free | Checking market demand for your idea | [Google Trends](https://trends.google.com) |
+| FormPine | Free / Paid | Draft surveys from research questions and share them by link or QR code | [FormPine](https://formpine.com/) |
 
 <br>
 
@@ -182,6 +183,7 @@ _We'll keep updating this — feel free to [contribute](https://github.com/nocod
 | Drift | Paid | AI-powered chatbots | [Drift](https://www.drift.com) |
 | Tidio | Free / Paid | No-code chatbot for SaaS | [Tidio](https://www.tidio.com) |
 | Zendesk | Paid | Customer support ticketing system | [Zendesk](https://www.zendesk.com) |
+| ChatPine | Free / Paid | Answer questions from FAQs and let a teammate take over a chat | [ChatPine](https://chatpine.com/) |
 
 <br>
 
